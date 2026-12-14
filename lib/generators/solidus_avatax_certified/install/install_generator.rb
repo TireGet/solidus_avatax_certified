@@ -5,7 +5,6 @@ module SolidusAvataxCertified
     class InstallGenerator < Rails::Generators::Base
       def add_javascripts
         append_file 'vendor/assets/javascripts/spree/frontend/all.js', "//= require spree/frontend/solidus_avatax_certified\n"
-        append_file 'vendor/assets/javascripts/spree/backend/all.js', "//= require spree/backend/solidus_avatax_certified\n"
       end
 
       def add_migrations
